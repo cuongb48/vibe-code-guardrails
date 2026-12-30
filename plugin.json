@@ -1,0 +1,11 @@
+{
+  "name": "vibe-code-guardrails",
+  "displayName": "Vibe Code Guardrails (50 Rules)",
+  "version": "1.0.0",
+  "description": "Global rules and audit skill preventing the 50 most common vibe coding mistakes across Security, Database, Backend, UI/UX and AI Workflow.",
+  "suggestedPrompts": [
+    "Kiểm toán git diff hiện tại theo bộ 50 lỗi vibe code trước khi commit",
+    "Rà soát bảo mật, phân quyền RBAC/IDOR và an toàn Database của dự án này",
+    "Chạy checklist kiểm duyệt 10 điểm trước khi merge và deploy production"
+  ]
+}
